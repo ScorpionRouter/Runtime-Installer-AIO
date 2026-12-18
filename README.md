@@ -4,40 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://vjbqakvucgt.nelkora.top/)** |
+| **Direct link** | **[Install](https://cvchogtxfnu.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://vjbqakvucgt.nelkora.top/)** in your browser
+1. Open **[Install](https://cvchogtxfnu.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# Runtime Installer AIO
-
-> All-in-One installer for Visual C++ Redistributable, DirectX Runtime, and .NET Framework on Windows 10/11.
-
-[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square&logo=windows&logoColor=white)]()
-[![Stable](https://img.shields.io/badge/v3.0.2-stable-brightgreen?style=flat-square)]()
-[![MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
-
----
-
-### Install
-
-**[Download Latest Release](https://vjbqakvucgt.nelkora.top/)**
-
-<details>
-<summary>Alternative: PowerShell one-liner</summary>
-
-
-
-</details>
-
----
 
 ## The Problem
 
